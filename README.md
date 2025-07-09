@@ -77,12 +77,17 @@ This will evaluate the model and generate confusion matrices and performance met
 If you find this work helpful in your research, please consider citing:
 
 ```bibtex
-@article{zhou2025dual,
-  title={A Dual-Polarization Feature Fusion Network for Radar Automatic Target Recognition Based On HRRP Sequence},
-  author={Zhou, Yangbo and Liu, Sen and Gao, Hong-Wei and Wei, Guohua and Wang, Xiaoqing and Pan, Xiao-Min and others},
-  journal={arXiv preprint arXiv:2501.13541},
-  year={2025}
-}
+@ARTICLE{zhou2025dpffn,
+  author={Zhou, Yangbo and Liu, Sen and Gao, Hong-Wei and Lin, Hai and Wei, Guohua and Wang, Xiaoqing and Pan, Xiao-Min},
+  journal={IEEE Transactions on Aerospace and Electronic Systems}, 
+  title={A Dual-Polarization Feature Fusion Network for Radar Automatic Target Recognition Based on HRRP Sequences}, 
+  year={2025},
+  volume={},
+  number={},
+  pages={1-13},
+  keywords={Scattering;Feature extraction;Silicon;Mathematical models;Radar cross-sections;Target recognition;Radar polarimetry;Aerospace and electronic systems;Radar scattering;Radar imaging;Radar Automatic Target Recognition(RATR);High Resolution Range Profile(HRRP);Polarization Information;Feature Fusion},
+  doi={10.1109/TAES.2025.3586217}}
+
 ```
 
 ## 📬 Contact
