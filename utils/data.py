@@ -20,7 +20,7 @@ class MyDataSetVH(Data.Dataset):
         return self.eh_data[idx, :, :], self.ev_data[idx, :, :], self.label[idx]
 
 def sort_by_number(file_path):
-    num = int(os.path.splitext(os.path.basename(file_path).split('=')[1])[0])
+    num = int(os.path.splitext(os.path.basename(file_path).split('_')[1])[0])
     return num
 
 def load_mat_file(file_path):

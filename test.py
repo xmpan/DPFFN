@@ -31,7 +31,7 @@ def main():
     parser.add_argument('-model', type=str, required=True, help='Path to the trained model file')
     parser.add_argument('-input_hh', type=str, required=True, help='Path to the input folder or file for testing')
     parser.add_argument('-input_vh', type=str, required=True, help='Path to the input folder or file for testing')
-    parser.add_argument('-device', type=str, default='cpu', help='Device to run the model (e.g., "cpu" or "cuda")')
+    parser.add_argument('-device', type=str, default='cuda', help='Device to run the model (e.g., "cpu" or "cuda")')
     parser.add_argument('-batch', type=int, default=1, help='Batch size for testing')
     parser.add_argument('-cls', type=int, default=10, help='Number of classes in the dataset')
     parser.add_argument('-len', type=int, default=512, help='Sequence length of the input data')
